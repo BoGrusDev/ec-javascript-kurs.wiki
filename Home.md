@@ -1,6 +1,6 @@
 # JavaScript Kurs
 
-***Detta är en preliminär plan ***
+_**Detta är en preliminär plan**_
 
 Alla lektioner kommer innehålla praktiska exempel. Varje lektion avsluta med en uppgift, som kommer att gås igenom vid nästkommande lektion.
 
