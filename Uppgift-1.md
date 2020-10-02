@@ -4,7 +4,7 @@
 
 Skapa en valutaräknare som listar och beräknar valutir från kronoer.
 
-**T.e.x: 100 SEK to USD, eller 540 GBP till SEK**
+*T.e.x: 100 SEK to USD, eller 540 GBP till SEK*
 
 * Definiera alla valutor in en Array med Object-
 * Innehållande Namn, Valuta och kurs, tex (Storbritannien, GBP, 11.4)
