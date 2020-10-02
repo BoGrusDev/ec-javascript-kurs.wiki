@@ -11,6 +11,9 @@ Alla lektioner kommer innehålla praktiska exempel. Varje lektion avsluta med en
 - Variables
 - Object
 
+[Uppgift 1](https://github.com/BoGrusDev/ec-javascript-kurs/wiki/Uppgift-1)
+
+
 ### Lektion 1
 - Introduktion
 - Grunder om JavaScript
