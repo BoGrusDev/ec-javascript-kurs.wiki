@@ -1,7 +1,7 @@
 # JavaScript Kurs
 
 ## Steg - Övningar
-* [Steg 15 - Kunder](https://github.com/BoGrusDev/ec-javascript-kurs/wiki/Steg-17---Kunder)
+* [Steg 17 - Kunder](https://github.com/BoGrusDev/ec-javascript-kurs/wiki/Steg-17---Kunder)
 
 _**Detta är en preliminär plan**_
 
