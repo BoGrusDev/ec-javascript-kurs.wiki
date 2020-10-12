@@ -1,5 +1,8 @@
 # JavaScript Kurs
 
+## Steg - Övningar
+* [Steg 15 - Kunder](https://github.com/BoGrusDev/ec-javascript-kurs/wiki/Steg-17---Kunder)
+
 _**Detta är en preliminär plan**_
 
 Alla lektioner kommer innehålla praktiska exempel. Varje lektion avsluta med en uppgift, som kommer att gås igenom vid nästkommande lektion.
